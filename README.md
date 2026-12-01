@@ -1,3 +1,5 @@
-# folio-2025 staging
+# folio 2026
 
-Built from https://github.com/brunosimon/folio-2025 (MIT, (c) 2025 Bruno Simon). Analytics tag and unused .wav files removed.
+Saitec's folio, live at https://saitec.github.io/github-run/folio-2026/
+
+Built on https://github.com/brunosimon/folio-2025 (MIT, (c) 2025 Bruno Simon). Source is on the `folio-2026-src` branch.
