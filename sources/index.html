@@ -39,6 +39,24 @@
     <link rel="preload" href="/palette.ktx" as="fetch" crossorigin>
 </head>
 <body>
+    <!-- Preloader: black, one plus flickers on, then the floor wakes up. Hidden once the 3D world draws. -->
+    <style>
+        .preloader{position:fixed;inset:0;z-index:9999;overflow:hidden;pointer-events:none;background:#000;animation:pre-bg 2.5s .4s ease-out forwards;transition:opacity 1s ease,visibility 0s 1s}
+        .is-preloaded .preloader{opacity:0;visibility:hidden}
+        .preloader .floor{position:absolute;left:50%;top:56%;width:260vmax;height:260vmax;margin:-130vmax 0 0 -130vmax;transform:perspective(1100px) rotateX(60deg) rotateZ(38deg);-webkit-mask-image:radial-gradient(closest-side,#000 18%,transparent 62%);mask-image:radial-gradient(closest-side,#000 18%,transparent 62%)}
+        .preloader i{position:absolute;inset:0;opacity:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cpath d='M120 108v24M108 120h24' stroke='%23a06bff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E");background-size:240px 240px;filter:drop-shadow(0 0 7px #8b5cf6)}
+        .preloader .a{background-position:calc(50% + 80px) calc(50% + 160px);animation:pre-on 1.1s 1.5s steps(1) forwards,pre-pulse 3.1s 2.6s ease-in-out infinite}
+        .preloader .b{background-position:calc(50% + 160px) calc(50% + 80px);animation:pre-on 1.3s 2s steps(1) forwards,pre-pulse 2.3s 3.3s ease-in-out infinite}
+        .preloader .c{background-position:50% 50%;-webkit-mask-image:radial-gradient(circle,transparent 150px,#000 151px);mask-image:radial-gradient(circle,transparent 150px,#000 151px);animation:pre-on .9s 2.5s steps(1) forwards,pre-pulse 2.7s 3.4s ease-in-out infinite}
+        .preloader .seed{background-repeat:no-repeat;background-position:50% 50%;filter:drop-shadow(0 0 10px #b794ff) drop-shadow(0 0 28px #8b5cf6);animation:pre-on 1.2s .5s steps(1) forwards,pre-pulse 1.9s 1.7s ease-in-out infinite}
+        @keyframes pre-bg{to{background:#1c171f}}
+        @keyframes pre-on{0%{opacity:0}8%{opacity:.9}14%{opacity:.1}26%{opacity:.7}32%{opacity:0}47%{opacity:1}55%{opacity:.3}70%{opacity:.9}78%{opacity:.5}100%{opacity:1}}
+        @keyframes pre-pulse{0%,100%{opacity:1}50%{opacity:.55}}
+        @media (prefers-reduced-motion:reduce){.preloader,.preloader i{animation:none!important;opacity:1;background-color:#1c171f}}
+    </style>
+    <div class="preloader" aria-hidden="true"><div class="floor"><i class="seed"></i><i class="a"></i><i class="b"></i><i class="c"></i></div></div>
+    <script>setTimeout(function(){document.documentElement.classList.add('is-preloaded')},45000)</script>
+
 
     <div class="js-fonts-loader fonts-loader">
         <div class="font nunito" data-font="400 20px Nunito"> </div>
@@ -212,10 +230,10 @@
                         <div class="js-content content home-content">
                             <div class="content-inner">
                                 <div class="title">Saitec's Home</div>
-                                <p class="text">Welcome!</p>
-                                <p class="text">My name is <strong>Saitec</strong>. I build where <strong>AI meets AR</strong>.</p>
-                                <p class="text">This is my new folio, and it is still being built. It runs on <a href="https://github.com/brunosimon/folio-2025" target="_blank" rel="noreferrer">Bruno Simon's open-source folio</a>. The projects, career and lab areas still show his original work for now. Drive around and find the secrets of this world.</p>
-                                <p class="text">And don't break anything!</p>
+                                <p class="text">Hey, I'm <strong>Sai</strong>.</p>
+                                <p class="text">I build where <strong>AI meets AR</strong>. Twelve years of starting companies. Four of them acquired.</p>
+                                <p class="text">Today I run <strong>ShopOS</strong>, an AI roll-up for creative studios. I also contribute to <strong>SeeIt AI</strong> and invest through <strong>Spuddish</strong>.</p>
+                                <p class="text">Drive around. The career road, the projects and the lab are all mine. And don't break anything!</p>
                             </div>
                         </div>
 
@@ -670,38 +688,31 @@
                             <div class="content-inner">
                                 <div class="title">Behind the scene</div>
                                 <p class="text">
-                                    This world runs on Bruno Simon's open-source folio.
-                                    <br />Everything below is Bruno's own write-up of how he built it.
+                                    This world is a remix.
+                                    <br />Bruno Simon built the original and gave all of it away.
                                 </p>
-                                
+
+                                <h2 class="title">The original</h2>
+                                <p class="text">
+                                    The car, the physics, the weather and the map are from <a href="https://github.com/brunosimon/folio-2025" target="_blank" rel="noreferrer">Bruno Simon's folio 2025</a>, shared under the <a href="https://choosealicense.com/licenses/mit/" target="_blank" rel="noreferrer">MIT license</a>.
+                                    <br />Go drive <a href="https://bruno-simon.com" target="_blank" rel="noreferrer">his version</a> too. It is the real thing.
+                                </p>
+
+                                <h2 class="title">The remix</h2>
+                                <p class="text">
+                                    I swapped in my own journey: the letters, the career road, the projects and the lab.
+                                    <br />My source is open as well, on <a href="https://github.com/saitec/github-run/tree/folio-2026-src" target="_blank" rel="noreferrer">GitHub</a>. Remix it again.
+                                </p>
+
                                 <h2 class="title">Three.js</h2>
                                 <p class="text">
-                                    <a href="https://threejs.org" target="_blank" rel="noreferrer">Three.js</a> is the library I’m using to render this 3D world.
-                                    <br />It was created by <strong>mr.doob</strong> (<a href="https://x.com/mrdoob" target="_blank" rel="noreferrer">X</a>, <a href="http://github.com/mrdoob" target="_blank" rel="noreferrer">GitHub</a>), followed by hundreds of awesome developers, one of which being Sunag (<a href="https://x.com/sea3dformat" target="_blank" rel="noreferrer">X</a>, <a href="https://github.com/sunag" target="_blank" rel="noreferrer">GitHub</a>) who added <a href="https://github.com/mrdoob/three.js/wiki/Three.js-Shading-Language" target="_blank" rel="noreferrer">TSL</a>, enabling the use of both WebGL and WebGPU, making this portfolio possible.
+                                    <a href="https://threejs.org" target="_blank" rel="noreferrer">Three.js</a> renders this 3D world. It was created by <strong>mr.doob</strong> and hundreds of developers.
+                                    <br />Bruno teaches it at <a href="https://threejs-journey.com" target="_blank" rel="noreferrer">Three.js Journey</a>.
                                 </p>
-                                
-                                <h2 class="title">Three.js Journey</h2>
+
+                                <h2 class="title">Music</h2>
                                 <p class="text">
-                                    If you want to learn Three.js, I got you covered with this <a href="https://threejs-journey.com" target="_blank" rel="noreferrer">huge course</a>.
-                                    <br />It contains everything you need to start building awesome stuff with Three.js (and much more).
-                                </p>
-                                
-                                <h2 class="title">Devlogs</h2>
-                                <p class="text">
-                                    I’ve been making devlogs since the very start of this portfolio and you can find them all on my <a href="https://www.youtube.com/playlist?list=PL5nApUt6Z8sTZxEsEMd8x89OCKCAAfNL0" target="_blank" rel="noreferrer">Youtube channel</a>.
-                                </p>
-                                
-                                <h2 class="title">Source code</h2>
-                                <p class="text">
-                                    The code is available on <a href="https://github.com/brunosimon/folio-2025" target="_blank" rel="noreferrer">GitHub</a> under <a href="https://choosealicense.com/licenses/mit/" target="_blank" rel="noreferrer">MIT license</a>. Even the Blender files are there, so have fun!
-                                    <br />For security reasons, I’m not sharing the server code, but the portfolio works without it.
-                                </p>
-                                
-                                <h2 class="title">Musics</h2>
-                                <p class="text">
-                                    The music you hear was made especially for this portfolio by the awesome Kounine (<a href="https://linktr.ee/Kounine" target="_blank" rel="noreferrer">Linktree</a>).
-                                    <br />They are now under <a href="https://choosealicense.com/licenses/cc0-1.0/" target="_blank" rel="noreferrer">CC0 license</a>, meaning you can do whatever you want with them!
-                                    <br />Download them <a href="https://github.com/brunosimon/folio-2025/tree/main/static/sounds/musics" target="_blank" rel="noreferrer">here</a>.
+                                    The music was made for the original by Kounine (<a href="https://linktr.ee/Kounine" target="_blank" rel="noreferrer">Linktree</a>), under the <a href="https://choosealicense.com/licenses/cc0-1.0/" target="_blank" rel="noreferrer">CC0 license</a>.
                                 </p>
 
                                 <h2 class="title">Some more links</h2>
@@ -712,7 +723,7 @@
                                 </ul>
 
                                 <p class="text text-faded text-align-right">
-                                    — Bruno
+                                    — Sai
                                 </p>
                             </div>
                         </div>
@@ -802,51 +813,6 @@
                 </div>
             </div>
 
-            <!-- Discord -->
-            <div class="js-modal modal discord" data-name="discord">
-                <div class="container">
-                    <div class="content">
-                        <button class="js-close close">
-                            <img class="icon is-default" src="ui/close.svg" loading="lazy">
-                            <span class="icon is-xbox">A</span>
-                        </button>
-
-                        <div class="title"><img src="ui/discord.svg" loading="lazy"> Discord</div>
-
-                        <div class="items">
-                            <div class="item">
-                                <div class="title-container">
-                                    <div class="line left"></div>
-                                    <div class="title">Public server</div>
-                                    <div class="line right"></div>
-                                </div>
-                                <p>Come hang out with Bruno Simon's Three.js Journey community<span class="optional">, show us your projects and ask us anything</span>.</p>
-                                <div class="button-container">
-                                    <a href="https://discord.com/channels/769928116701233152/1445064878384480288" target="_blank" rel="noreferrer" class="button">
-                                        Join server
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="item">
-                                <div class="title-container">
-                                    <div class="line left"></div>
-                                    <div class="title">Private messages</div>
-                                    <div class="line right"></div>
-                                </div>
-                                <p>Contact Saitec directly.</p>
-                                <div class="button-container">
-                                    <a href="https://5aitec.com" target="_blank" rel="noreferrer" class="button">
-                                        Say hi
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                    
-                    </div>
-                </div>
-            </div>
-
-            <!-- Map -->
             <div class="js-modal modal map" data-name="map">
 
                 <button class="js-close close">

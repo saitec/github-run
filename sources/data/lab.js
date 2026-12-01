@@ -1,80 +1,18 @@
+// `line` and `emoji` feed scripts/saitec-cards.mjs.
+const lab = (slug, title, url, emoji, line, color) => ({ title, url, emoji, line, color, slug, image: `${slug}.png`, imageMini: `${slug}-mini.png` })
+
 export default [
-    {
-        title: 'Black Hole',
-        url: 'https://awwwards-2022-workshop.vercel.app',
-        image: 'black-hole.ktx',
-        imageMini: 'black-hole-mini.ktx'
-    },
-    {
-        title: 'Infinite World',
-        url: 'https://infinite-world.vercel.app',
-        image: 'infinite-world.ktx',
-        imageMini: 'infinite-world-mini.ktx'
-    },
-    {
-        title: 'My Room in 3D',
-        url: 'https://my-room-in-3d.vercel.app',
-        image: 'my-room-in-3d.ktx',
-        imageMini: 'my-room-in-3d-mini.ktx',
-    },
-    {
-        title: 'Particles System',
-        url: 'https://three-js-tsl-particles-system.vercel.app',
-        image: 'particles-system.ktx',
-        imageMini: 'particles-system-mini.ktx'
-    },
-    {
-        title: 'Stylized Low Poly',
-        url: 'https://stylized-low-poly.vercel.app',
-        image: 'stylized-low-poly.ktx',
-        imageMini: 'stylized-low-poly-mini.ktx'
-    },
-    {
-        title: 'Holographic terrain',
-        url: 'https://experiment-holographic-terrain.vercel.app',
-        image: 'holographic-terrain.ktx',
-        imageMini: 'holographic-terrain-mini.ktx'
-    },
-    {
-        title: 'Woodkid Volcano Robot',
-        url: 'https://experiment-woodkid-volcano-robot.vercel.app',
-        image: 'woodkid-volcano-robot.ktx',
-        imageMini: 'woodkid-volcano-robot-mini.ktx'
-    },
-    {
-        title: 'Bounce Friday',
-        url: 'https://threejs-journey.com/apps/bounce-friday/',
-        image: 'bounce-friday.ktx',
-        imageMini: 'bounce-friday-mini.ktx'
-    },
-    {
-        title: 'VFX flames',
-        url: 'https://threejs.org/examples/webgpu_tsl_vfx_flames.html',
-        image: 'vfx-flames.ktx',
-        imageMini: 'vfx-flames-mini.ktx'
-    },
-    {
-        title: 'VFX tornado',
-        url: 'https://threejs.org/examples/webgpu_tsl_vfx_tornado.html',
-        image: 'vfx-tornado.ktx',
-        imageMini: 'vfx-tornado-mini.ktx'
-    },
-    {
-        title: 'DOOM Portal',
-        url: 'https://doom-portal-in-webgl.vercel.app',
-        image: 'doom-portal.ktx',
-        imageMini: 'doom-portal-mini.ktx'
-    },
-    {
-        title: 'Organic Sphere',
-        url: 'https://organic-sphere.vercel.app',
-        image: 'organic-sphere.ktx',
-        imageMini: 'organic-sphere-mini.ktx'
-    },
-    {
-        title: 'Attractors',
-        url: 'https://threejs.org/examples/webgpu_tsl_compute_attractors_particles.html',
-        image: 'attractors.ktx',
-        imageMini: 'attractors-mini.ktx'
-    }
+    lab('github-run', 'GitHub Run', 'https://github.com/saitec/github-run', '🌱', 'One fix. One insight. Every day.', '#47c97a'),
+    lab('reelfactory', 'ReelFactory', 'https://github.com/saitec/reelfactory', '🎞️', 'My content factory, out in the open.', '#ff5b2e'),
+    lab('ai-car-perfume', 'AI Car Perfume', 'https://github.com/saitec/ai-car-perfume', '🚗', 'A model launches a car perfume company by itself.', '#9b6bff'),
+    lab('ai-cloud-kitchen', 'AI Cloud Kitchen', 'https://github.com/saitec/ai-cloud-kitchen', '🍲', 'A model starts a cloud kitchen by itself.', '#ffb400'),
+    lab('ai-browser-fork', 'AI Browser Fork', 'https://github.com/saitec/ai-browser-fork', '🌾', 'A model studies a new Chrome fork by itself.', '#5aa7ff'),
+    lab('mac-vs-pc-remix', 'Mac vs PC Remix', 'https://github.com/saitec/mac-vs-pc-remix', '💻', 'The Mac and PC ads, remixed with AI video.', '#ff7ac3'),
+    lab('generative-sound-sheets', 'Sound Sheets', 'https://github.com/saitec/generative-sound-sheets', '🔊', 'Sounds for future websites. All made in code.', '#ffd21f'),
+    lab('apple-dna-design-study', 'Apple DNA Study', 'https://github.com/saitec/apple-dna-design-study', '🍎', 'Apple\'s interface habits, rebuilt for generative media.', '#ff5b2e'),
+    lab('ai-lab-careers-page', 'AI Lab Careers', 'https://github.com/saitec/ai-lab-careers-page', '🚀', 'One painted day. Ten open roles.', '#2f7bff'),
+    lab('research-studies', 'Research Studies', 'https://github.com/saitec/research-studies', '🧪', 'Voice research, a phone-OS site, video style kits.', '#47c97a'),
+    lab('battle-cards', 'Battle Cards', 'https://battlecards.substack.com', '🃏', 'My Substack. One card for every idea.', '#9b6bff'),
+    lab('skills', 'Skills.md', 'https://5aitec.com/skills', '🧠', 'What I know, written as skill files.', '#ffb400'),
+    lab('foveated-encoder', 'Foveated VR', 'https://github.com/saitec/Foveated-Encoder-for-VR', '👁️', 'Sharp where you look. An early VR experiment.', '#5aa7ff'),
 ]

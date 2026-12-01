@@ -1,3 +1,4 @@
+import { careerStart } from '../../../data/career.js'
 import * as THREE from 'three/webgpu'
 import { Game } from '../../Game.js'
 import { color, float, Fn, luminance, max, mix, positionGeometry, step, texture, uniform, uv, vec4 } from 'three/tsl'
@@ -155,7 +156,7 @@ export class CareerArea extends Area
         this.year.originZ = this.year.group.position.z
         this.year.size = 17
         this.year.offsetTarget = 0
-        this.year.start = 2008
+        this.year.start = careerStart
         this.year.current = this.year.start
 
         //    Digit indexes
