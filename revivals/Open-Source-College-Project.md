@@ -39,7 +39,7 @@
 > in 2016 i wrote a few python scripts to grab research papers.
 > list the links on a page. filter the PDFs. download them.
 > plus a text file with 6,510 engineering paper links.
-> the code is untouched. the old README was one line. it's in [`README-2016.md`](README-2016.md).
+> the code is untouched. the old README was one line. it's in [`README-2016.md`](https://github.com/saitec/Open-Source-College-Project/blob/HEAD/README-2016.md).
 > this page is the story: how students found knowledge then, and how they find it now.
 > it's long. take a snack. 🍪
 

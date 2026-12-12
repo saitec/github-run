@@ -31,7 +31,7 @@
 > 🦕 **honest intro.**
 > this is a fork. i didn't write A-Frame. the brilliant folks at Mozilla's VR team did.
 > in november 2016 i forked their starter kit to build VR scenes in the browser.
-> the code is untouched. their original README is in [`README-2016.md`](README-2016.md).
+> the code is untouched. their original README is in [`README-2016.md`](https://github.com/saitec/aframe-boilerplate/blob/HEAD/README-2016.md).
 > this page is my ten-year story with the 3D web.
 > it was a wild ride. get comfy. 🛋️
 
