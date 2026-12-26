@@ -45,7 +45,7 @@ Skip:
 - [ ] Diff is small and only touches what the bug needs
 - [ ] PR text: what broke, why, how it's fixed, how it was tested
 - [ ] PR text says "Drafted with Claude, reviewed by me"
-- [ ] It's all in `fixes/YYYY-MM-DD-repo/`
+- [ ] It's all in one day folder, laid out as [fixes/README.md](fixes/README.md) says
 
 ## 💡 an insight is ready when
 

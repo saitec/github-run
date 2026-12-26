@@ -32,7 +32,7 @@
 > it carries a video filter called Transform.
 > Transform turns 360 video from a flat world-map layout into a cube.
 > the filter came from Facebook's open-source 360 work. i forked it to learn and play.
-> the code is untouched. the old README is in [`README-2016.md`](README-2016.md).
+> the code is untouched. the old README is in [`README-2016.md`](https://github.com/saitec/VR-Video-Compressor/blob/HEAD/README-2016.md).
 > this page is the story around it. pour a coffee. ☕
 
 ---

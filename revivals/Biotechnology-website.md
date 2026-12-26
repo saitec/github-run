@@ -33,7 +33,7 @@
 > a herbal supplement project called Pavitra, from South India.
 > this repo is that page: one HTML file, its CSS, its fonts, a tracking script.
 > the original README said it was "only indicative and not final". it never became final. 😅
-> the files are untouched. the old README is in [`README-2016.md`](README-2016.md).
+> the files are untouched. the old README is in [`README-2016.md`](https://github.com/saitec/Biotechnology-website/blob/HEAD/README-2016.md).
 > this page is the story of how brands got built online, then and now.
 > it's also, quietly, the story of my job today. 🛍️
 

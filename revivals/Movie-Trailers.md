@@ -35,7 +35,7 @@
 > six movies. six posters. click one, watch the trailer.
 > the original README said "this is my first shot at some code, so go easy on it."
 > ten years later, i'm going easy on it. mostly. 😄
-> the code is untouched. the old README is in [`README-2016.md`](README-2016.md).
+> the code is untouched. the old README is in [`README-2016.md`](https://github.com/saitec/Movie-Trailers/blob/HEAD/README-2016.md).
 > grab popcorn. this one's personal. 🍿
 
 ---

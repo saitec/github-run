@@ -9,6 +9,8 @@
 a public notebook of things i ship while building [ShopOS](https://shopos.ai) and [SeeIt](https://5aitec.com).
 written by me.
 
+**status, 12 dec 2026:** 3 runs logged since 26 nov. 0 fixes sent upstream yet. 8 revivals and 1 skill shipped.
+
 </div>
 
 ---

@@ -22,7 +22,7 @@
 
 > 🦕 **heads up.** this README is new. the code is not.
 > the code is exactly what 2016 me pushed. C++, CUDA, OpenCV, an Oculus Rift.
-> the original README lives in [`README-2016.md`](README-2016.md).
+> the original README lives in [`README-2016.md`](https://github.com/saitec/Foveated-Encoder-for-VR/blob/HEAD/README-2016.md).
 > this page is the story. what it was. what changed. what i'd build now.
 > grab a chai. it's a long one. ☕
 

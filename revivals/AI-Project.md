@@ -34,7 +34,7 @@
 > this repo, and its twin [AI-Project](https://github.com/saitec/AI-Project), are the same thing.
 > scaffolding for a chatbot on a platform called init.ai.
 > pushed a day apart in november 2016. yes, i pushed it twice. we'll talk about that. 😅
-> the code is exactly as it was. the old README is in [`README-2016.md`](README-2016.md).
+> the code is exactly as it was. the old README is in [`README-2016.md`](https://github.com/saitec/AI-Project/blob/HEAD/README-2016.md).
 > this page is the ten-year story. the most dramatic ten years in AI history, honestly.
 
 ---
