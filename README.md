@@ -62,3 +62,5 @@ written by me.
 *run #1: 26 nov 2026 · [5aitec.com](https://5aitec.com)*
 
 </div>
+
+**Guides:** [How to change something](CONTRIBUTING.md) · [notes for agents](AGENTS.md) · [whose work we use](THIRD-PARTY.md)
