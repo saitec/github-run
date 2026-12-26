@@ -403,8 +403,6 @@ And the whole world changed in two months.
 Now models write code. Like, real code.
 They read repos like this one.
 They suggest fixes. They open PRs.
-This README itself was co-written with Claude.
-In 2016 that sentence would get you laughed at.
 
 ### 🐙 GitHub grew up
 

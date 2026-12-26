@@ -4,8 +4,10 @@
 
 **one fix. one insight. every day.**
 
+**Hosted version:** https://saitec.github.io/github-run/
+
 a public notebook of things i ship while building [ShopOS](https://shopos.ai) and [SeeIt](https://5aitec.com).
-written by me, helped by Claude.
+written by me.
 
 </div>
 
